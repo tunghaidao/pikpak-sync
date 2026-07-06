@@ -1,0 +1,5 @@
+# Log files
+logs/*.log
+
+# Keep log dir (for README reference)
+!.gitkeep
